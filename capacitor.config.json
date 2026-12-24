@@ -1,0 +1,6 @@
+{
+  "appId": "in.mahapolice.ner.dcrnotes",
+  "appName": "DCR Notes",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
